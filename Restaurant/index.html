@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Bill Generator</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Main Container -->
+    <div class="container">
+
+        <!-- Heading -->
+        <h1>🍴 Bite Bliss</h1>
+        <p class="tagline">Fresh Food • Happy Mood</p>
+
+        <!-- Customer Details -->
+        <div class="customer-details">
+
+            <h2>Customer Details</h2>
+
+            <label for="customerName">Customer Name</label>
+            <input type="text" id="customerName" placeholder="Enter Customer Name">
+
+            <label for="tableNumber">Table Number</label>
+            <input type="number" id="tableNumber" placeholder="Enter Table Number">
+
+        </div>
+
+        <!-- Menu Section -->
+        <div class="menu">
+
+            <h2>Menu</h2>
+
+            <table>
+
+                <tr>
+                    <th>Select</th>
+                    <th>Food Item</th>
+                    <th>Price</th>
+                    <th>Quantity</th>
+                </tr>
+
+                <tr>
+                    <td><input type="checkbox" id="pizza"></td>
+                    <td>🍕 Pizza</td>
+                    <td>₹250</td>
+                    <td><input type="number" id="pizzaQty" min="0" value="0"></td>
+                </tr>
+
+                <tr>
+                    <td><input type="checkbox" id="burger"></td>
+                    <td>🍔 Burger</td>
+                    <td>₹150</td>
+                    <td><input type="number" id="burgerQty" min="0" value="0"></td>
+                </tr>
+
+                <tr>
+                    <td><input type="checkbox" id="pasta"></td>
+                    <td>🍝 Pasta</td>
+                    <td>₹180</td>
+                    <td><input type="number" id="pastaQty" min="0" value="0"></td>
+                </tr>
+
+                <tr>
+                    <td><input type="checkbox" id="coke"></td>
+                    <td>🥤 Coke</td>
+                    <td>₹50</td>
+                    <td><input type="number" id="cokeQty" min="0" value="0"></td>
+                </tr>
+
+                <tr>
+                    <td><input type="checkbox" id="icecream"></td>
+                    <td>🍨 Ice Cream</td>
+                    <td>₹100</td>
+                    <td><input type="number" id="icecreamQty" min="0" value="0"></td>
+                </tr>
+
+            </table>
+
+        </div>
+
+        <!-- Member Discount -->
+        <div class="discount">
+
+            <h2>Member Discount</h2>
+
+            <label>
+                <input type="radio" name="member" value="yes">
+                Yes
+            </label>
+
+            <label>
+                <input type="radio" name="member" value="no" checked>
+                No
+            </label>
+
+        </div>
+
+        <!-- Payment -->
+        <div class="payment">
+
+            <h2>Payment Method</h2>
+
+            <select id="payment">
+
+                <option>Cash</option>
+                <option>UPI</option>
+                <option>Card</option>
+
+            </select>
+
+        </div>
+
+        <!-- Buttons -->
+
+        <div class="buttons">
+
+            <button id="generateBtn">Generate Bill</button>
+
+            <button id="resetBtn">Reset</button>
+
+            <button id="printBtn">Print Bill</button>
+
+        </div>
+
+        <!-- Bill Section -->
+
+        <div class="bill">
+
+            <h2>Bill Summary</h2>
+
+            <div id="billOutput">
+
+                <p>Your bill will appear here...</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
